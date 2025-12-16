@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vigenère Cipher</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔐</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🔐 Vigenère Cipher</h1>
+            <p class="subtitle">เข้ารหัส / ถอดรหัส ข้อความ</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Input Section -->
+            <div class="input-group">
+                <label for="inputText">📝 ข้อความ (Input)</label>
+                <textarea 
+                    id="inputText" 
+                    placeholder="พิมพ์ข้อความที่นี่..."
+                    rows="4"
+                ></textarea>
+            </div>
+
+            <!-- Key Input -->
+            <div class="input-group">
+                <label for="keyInput">🔑 Key (A-Z)</label>
+                <input 
+                    type="text" 
+                    id="keyInput" 
+                    placeholder="ใส่รหัสลับ เช่น SECRET"
+                    autocomplete="off"
+                >
+            </div>
+
+            <!-- Buttons -->
+            <div class="button-group">
+                <button id="encryptBtn" class="btn btn-primary">
+                    🔒 เข้ารหัส
+                </button>
+                <button id="decryptBtn" class="btn btn-secondary">
+                    🔓 ถอดรหัส
+                </button>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-group">
+                <button id="clearBtn" class="btn-icon" title="ล้างข้อมูล">
+                    🗑️
+                </button>
+                <button id="swapBtn" class="btn-icon" title="สลับ Input/Output">
+                    🔄
+                </button>
+                <button id="copyBtn" class="btn-icon" title="คัดลอกผลลัพธ์">
+                    📋
+                </button>
+            </div>
+
+            <!-- Status -->
+            <div id="status" class="status"></div>
+
+            <!-- Output Section -->
+            <div class="input-group">
+                <label for="outputText">📤 ผลลัพธ์ (Output)</label>
+                <textarea 
+                    id="outputText" 
+                    placeholder="ผลลัพธ์จะแสดงที่นี่..."
+                    rows="4"
+                    readonly
+                ></textarea>
+            </div>
+        </main>
+
+        <!-- Info Card -->
+        <div class="info-card">
+            <h3>📚 วิธีใช้งาน</h3>
+            <ol>
+                <li>ใส่ข้อความที่ต้องการเข้ารหัส/ถอดรหัส</li>
+                <li>ใส่ Key (ตัวอักษร A-Z)</li>
+                <li>กดปุ่มเข้ารหัสหรือถอดรหัส</li>
+            </ol>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with ❤️ | <a href="/docs" target="_blank">API Docs</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
